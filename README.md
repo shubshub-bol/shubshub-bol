@@ -28,7 +28,6 @@
 
 - 📫 How to reach me **sy247792@gmail.com**
 
-- 📄Resume [https://drive.google.com/file/d/1D8TiCVywBAIEQyVce0X1ENVHt6-b5EoM/view?usp=drive_link](https://drive.google.com/file/d/1D8TiCVywBAIEQyVce0X1ENVHt6-b5EoM/view?usp=drive_link)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
