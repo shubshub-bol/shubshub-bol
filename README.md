@@ -1,44 +1,45 @@
 <div align="center">
 
-<!-- Animated Matrix Background Header with Particles -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=S%20YADAV&fontSize=50&fontColor=000000&animation=twinkling&fontAlignY=32&desc=AI%20ENGINEER%20%7C%20MACHINE%20LEARNING%20%7C%20GEN%20AI%20ENGINEER&descAlignY=51&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f6c9ae,50:f2a15f,100:9cc8ea&height=200&section=header&text=Shubham%20Yadav&fontSize=52&fontColor=2b2420&fontAlignY=34&desc=AI%20engineer%20%C2%B7%20LLM%20agents%20%C2%B7%20RAG&descSize=18&descAlignY=54&animation=fadeIn" />
 
-<!-- Matrix Rain Effect -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+**I build LLM agents and RAG pipelines, and ship them to production.**<br>
+Agentic AI developer at **Bradsol**, Hyderabad.
 
-
-
-</div>
-
-
-</div>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://clojure.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Clojure_logo.svg" alt="clojure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-<p align="left">
-
-
-
-- 🔭 I’m currently working on customised chatbots [personal chat bots](https://thoughfulchat.streamlit.app)
-
-- 👯 I’m looking to collaborate on llm orchestration projects **thoughtful-plato**
-
-- 🤝 I’m looking for help with data prepration for llm training **thoughtful-plato**
-
-- 👨‍💻 All of my projects are available at [https://github.com/shubshub-bol](https://github.com/shubshub-bol)
-
-- 📫 How to reach me **sy247792@gmail.com**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/shubham-yadav-ds/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/shubham-yadav-ds/" height="30" width="40" /></a>
-<a href="https://kaggle.com/https://www.kaggle.com/datadragonblr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/datadragonblr" height="30" width="40" /></a>
-</p>
-
-### 🐍 **CONTRIBUTION SNAKE**
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Game" />
+<a href="https://shubshub-bol.vercel.app"><img src="https://img.shields.io/badge/Portfolio-shubshub--bol.vercel.app-c8583a?style=flat-square" /></a>
+<a href="https://www.linkedin.com/in/shubham-yadav-ds/"><img src="https://img.shields.io/badge/LinkedIn-shubham--yadav--ds-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.kaggle.com/datadragonblr"><img src="https://img.shields.io/badge/Kaggle-datadragonblr-20BEFF?style=flat-square&logo=kaggle&logoColor=white" /></a>
+<a href="mailto:sy247792@gmail.com"><img src="https://img.shields.io/badge/Email-sy247792%40gmail.com-2b2420?style=flat-square&logo=gmail&logoColor=white" /></a>
 
 </div>
-
 
 ---
+
+### Agents in production
+
+- **HR policy knowledge agent** (Bradsol): employees ask about policy in plain language, and every answer is grounded in the company's own documents.
+- **Autonomous telecom billing agent** (Bradsol): reads EDI files and runs billing end to end, with validation and reconciliation before any payment.
+- **Real-time voice agent for emergency calls** (Trinity Mobility): speech to LLM to speech on LiveKit, with on-prem Ollama for data residency.
+
+### Projects
+
+| Project | What it does |
+| --- | --- |
+| [Chintan GPT](https://github.com/shubshub-bol/chintan_gpt) | Llama 3.2 fine-tuned with Unsloth and QLoRA to reason step by step before it answers |
+| [Ask AI for YouTube](https://github.com/shubshub-bol/Integrating-AI-feature-in-youtube-chrome-extension-) | Chrome extension that runs RAG on a video's transcript with Gemini |
+| [Thoughtful chat](https://github.com/shubshub-bol/thoughtful-chat-bot-) | Gemini chat assistant in Streamlit with memory and streamed answers ([try it](https://thoughfulchat.streamlit.app)) |
+
+All my work is on [github.com/shubshub-bol](https://github.com/shubshub-bol).
+
+### Tools I build with
+
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,docker,aws,azure,postgres,mongodb,git,js,ts&perline=12" />
+
+**Agents and retrieval:** LangChain · LangGraph · LlamaIndex · CrewAI · AutoGen · MCP · n8n · ChromaDB · FAISS · Pinecone<br>
+**Models:** Claude · OpenAI GPT · Gemini · Ollama · Hugging Face Transformers<br>
+**Voice:** LiveKit (STT → LLM → TTS)
+
+### Open to
+
+Collaborating on agent orchestration, RAG and LLM evaluation. Reach me at **sy247792@gmail.com**.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9cc8ea,50:f2a15f,100:f6c9ae&height=100&section=footer" />
